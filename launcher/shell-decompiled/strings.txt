@@ -1,0 +1,1764 @@
+	``J~s
+	bj5n!M&
+	r'j	hD
+	u VhL
+                          
+         (((((                  H
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      (                          
+      </requestedPrivileges>
+      <requestedPrivileges>
+    </security>
+    <security>
+  </trustInfo>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`ABCDEFGHIJKLMNOPQRSTUVWXYZ{|}~
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+ !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+ (cannot create)
+ ,W7wf
+ Base Class Array'
+ Base Class Descriptor at (
+ Class Hierarchy Descriptor'
+ Complete Object Locator'
+ Type Descriptor'
+ delete
+ delete[]
+ new[]
+ path=
+ s!RhX
+ sssQ6
+!2%2)2-2125292=2
+!>z8SHf
+!HasParseError()
+!This program cannot be run in DOS mode.
+!hasRoot_
+!level_stack_.template Top<Level>()->inArray
+!originalPtr && !originalSize
+" "%1"
+" --relaunch
+","autoUpdate":true,"server":"
+","avatarUrl":
+","crash":
+","detail":"
+","duration":
+","gtaPath":"
+","h":"
+","hwid":
+","manifest":"
+","name":"
+","packsDisabled":"
+","quality":"
+","resolution":"
+","vsync":
+"B <1=
+"Microsoft.WebView2Runtime.Stable_8wekyb3d8bbwe
+"Sl-H1+
+"ok":true
+"type": "
+"type":"
+"url":"
+"{"type":"game/closed"}
+#>xuW{
+#ia"+b
+#r%W[e"tj
+$"8*HS
+$>eVY+
+$?(?,?0?4?8?<?@?D?H?L?P?T?X?\?`?d?h?l?p?t?x?|?
+%#z\um
+%0,090R0Z0b0t0
+%02X-%02X-%02X-%02X-%02X-%02X
+%BZ<>q
+%dc %lluMB RAM, %lluMB VRAM (%s)%s
+%s-%08X-%08X-%08X
+%s\%04d
+&Abiy"
+&N!eK]d
+'n|lHb.t
+(Press Retry to debug the application - JIT must be enabled)
+(null)
+({g7@(C
+)0<0~0
+)T3L'k
+)dQMaj
+)zB`z_
+*060S0~0;1]1]2}2
+*https://pki.codegic.com/crls/CodegicCA.crl0
+, power-saving
+,"7777777777777777
+,"admin":"
+,"perf":"
+,"staff":
+,+Y&	}1
+,https://pki.codegic.com/crls/CodegicRoot.crl0
+--relaunch
+-020H0M0[0z0
+-OkYrm
+-c -h %s -p %d -n %s
+-|EX%u
+-}	<	.p?(g{8W
+../launcher/
+../launcher/nlrp_launcher.exe
+.00cfg
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCC
+.CRT$XCL
+.CRT$XCU
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIAC
+.CRT$XIC
+.CRT$XIZ
+.CRT$XLA
+.CRT$XLZ
+.CRT$XPA
+.CRT$XPX
+.CRT$XPXA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.data$r
+.data$rs
+.fptable
+.idata$2
+.idata$3
+.idata$4
+.idata$5
+.idata$6
+.nlrpnew
+.rdata
+.rdata$T
+.rdata$r
+.rdata$sxdata
+.rdata$voltmd
+.rdata$zETW0
+.rdata$zETW1
+.rdata$zETW2
+.rdata$zETW9
+.rdata$zzzdbg
+.rsrc$01
+.rsrc$02
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.text$di
+.text$mn
+.text$x
+.text$yd
+.tls$ZZZ
+.uA?WS
+.xdata$x
+/&#|xz
+/)e0NJS
+/1(0&0$0"
+/auth/discord/nonce
+/auth/launcher/gate
+/auth/launcher/logout
+/auth/launcher/resume
+/content/
+/crash/report
+/index.html
+0 0(00080@0H0P0X0`0h0p0x0
+0 080<0T0X0p0t0x0|0
+0#1+1X2
+0$0,040<0D0L0T0\0d0l0t0|0
+0$0,040<0D0P0p0|0
+0$000P0X0d0
+0$000T0\0d0l0t0|0
+0(0-020O0
+0(040@0L0X0d0p0|0
+0)0/090J0Y0_0i0
+0)1B1d2
+0+0D0M0
+0,0D2H2L2`2d2h2l2p2t2x2|2
+0.0@0d0r0
+0/0B0P0[0~0
+00000000
+00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899
+000102030405060708091011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859606162636465666768697071727374757677787980818283848586878889909192939495969798990
+00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899uuuuuuuubtnufruuuuuuuuuuuuuuuuuu
+0123456789
+0123456789ABCDEF
+0123456789ABCDEF\
+0123456789abcdef
+030@0J0U0
+040904b0
+040A0Q0b0i0z0
+070A0K0b0l0
+080X0x0
+0<0P0X0l0
+0=0B0e0
+0E1i1o1
+0H0O0T0X0\0`0
+0^1d1q1y1
+0k172I2
+0r1{11272^2h2
+1 1$1(1,1014181<1@1D1H1L1P1T1X1\1`1d1h1l1p1t1x1|1
+1 1(10181@1H1P1X1`1h1p1x1
+1 1@1H1P1X1`1l1
+1 1f1t1
+1 2D2h2
+1!111A1Q1[1
+1"1+1c1m1w1
+1"10191
+1#1-1K1s1}1
+1#QNAN
+1#SNAN
+1$1,141<1D1L1T1\1d1l1
+1$1,141<1D1L1T1\1d1l1t1|1
+1$1D1P1p1
+1%1>1_1
+1%2/2S2j2
+1%ZS(y@
+1'5G5l5&787
+1(141@1L1X1d1p1|1
+1(181<1@1H1L1`1d1h1l1p1t1
+1(1L1^1u1
+1)11171
+1-1F1S1o1
+1/2@2[2z2
+101<1\1h1
+101Z1}1
+10252E4J4
+116L6[9
+123456789
+132B2a2i2x2
+141I1a1n1
+1486860438368026694
+172=2U2_2n2
+178.208.177.211
+181X1x1
+1:1?1]1
+1:1?1`1j1
+1?4L4S4\4x4
+1@1E1d1i1
+1F2S2r2
+1K2S2[2|2
+1L2P2T2X2\2`2
+1Y'";j
+1d(j==
+1v`;0%
+2 2$2(2,20282P2`2d2h2
+2 2(20282@2H2P2X2`2h2p2x2
+2 2(242T2`2
+2 242V2E3[3m3
+2 2@2\2x2
+2"3'3R3
+2#2V3j3
+2$2,242<2D2L2T2\2d2l2t2|2
+2$202T2\2d2l2t2|2
+2&777}8I9Y9j<
+2(2H2h2
+2(SmmkH
+2,31363L3d3u3}3
+2-2&464
+2-3O3X3r3h4m4s4x4
+2/343D3I3o3
+20260927014043Z
+211207101956Z
+212W2\2
+2145494=4A4E4I4M4
+220801000000Z
+232E2]2v2
+250507000000Z
+260805000000Z
+260810172028Z
+260927014043Z0+
+261009172028Z081
+282@2H2P2X2d2
+2DigiCert SHA256 RSA4096 Timestamp Responder 2026 10
+2I3N3k3p3
+2M3s3{3
+2OiW[G
+2[5F7W7
+2]3"5a5
+2`NQb.
+2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0 
+2s2K3|3
+3	4 4-484>4F4N4
+3 3$3<3L3\3l3p3t3
+3 3(30383@3H3P3X3`3h3p3x3
+3 3@3l3
+3"3*343c3j3
+3$3,343<3D3L3T3\3d3l3t3|3
+3$303P3\3|3
+3$3<3V3g364G4
+3(3-343;3r3
+3(383P3\3`3d3
+3(3H3h3
+3)4;4i4p4
+3,383X3`3h3t3
+3,424?4F4P4Y4b4
+3/343E3W3
+303V3F4W4&575
+311109235959Z0b1
+31N1`1n1
+343;3D3
+343U3^3
+353]3c3
+354E4u4
+364_4o4
+371104235959Z0c1
+380114235959Z0i1
+3<3H3h3t3
+3>]OtH
+3F3K3]3
+3M4c99;L;n;
+3p;t;x;|;
+4 4(40484@4H4P4X4`4h4p4x4
+4 40444D4H4L4T4l4|4
+4 404@4D4H4L4`4d4t4x4
+4 4O4g4
+4!5j6?:v;
+4$4(4,4044484<4P4T4X4
+4$4,444<4D4L4T4\4d4l4t4
+4$4,444<4D4L4T4\4d4l4t4|4
+4$4,444<4D4L4X4x4
+4$4,4<4D4L4T4\4d4l4t4|4
+4$424=4H4S4]4g4
+4(4H4h4
+4*5>5d5i5
+405"6X6
+491207101955Z071
+494#5O5t5
+4:5b5p5u5
+4=4V4u4
+4>4D4X4e4w4|4
+4J4Y4m4
+4http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0
+4mKad9
+5 5$5(5,5054585<5@5D5H5L5P5P=T=X=\=`=d=h=l=p=t=x=|=
+5 5$5<5@5D5H5L5P5d5h5p5t5x5
+5 5(50585@5H5P5X5`5h5p5x5
+5 5,5L5T5`5
+5 5054585<5@5H5`5p5t5
+5 5:5s5
+5 5<5N5T5
+5 6g6z6
+5!5%5+5/55595C5V5d5z5
+5!5)5/5>5M5
+5"5.53595D5J5P5Z5_5m5u5
+5#5,545A5I5U5Z5a5i5q5
+5$5(5054585@5T5\5p5x5
+5$5)5.5O5a5m5
+5$5,545<5D5L5T5\5d5l5t5
+5%6L6V7h7
+5&656I6a6t6
+5*6/6]6b6
+5,585\5d5l5t5|5
+526A6e6
+545V5e5
+575A5c5m5
+585=5t5y5
+586=6c6
+5<5B5J5R5m5v5|5
+5=5X5~5
+5@5E5\5g5
+5@5H5Z5g5
+5F5U5	6
+5F6K6S6c6h6p6x6
+5JF[mH(
+5K6b6q6w6
+5S:V8Fw
+5http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+5k657i7
+5q[qdD
+5v6&747
+6 6$6(6,6064686<6@6T6X6\6t6x6
+6 6,646L6d6x6
+6 61666D6R6b6h6q6
+6"7H7M7
+6$6(6,60646<6P6X6l6
+6$6*666U6[6
+6$606P6X6`6h6t6
+6&:+:=:
+6+606m6
+637N7g7
+646:6O6i6|6
+657:7`7
+686D6d6p6
+696F8Z8
+6;7<8L8]8e8u8
+6A7S7k7y7
+6B7b7g7
+6F7T7u7
+6gRY'p
+7	7,717L7Q7
+7	8%818R8
+7 7$7<7L7\7`7x7|7
+7 7&7.777Q7W7\7f7m7v7
+7!:W:8;H;
+7$7,747<7D7L7T7\7d7p7
+7$7,747@7d7l7t7|7
+7$707P7X7d7
+7&7,71777@7V7
+7&8+8]8}8
+7.7I9Y9o9{9
+727H7Z7l7
+72WebView2: Failed to find an installed WebView2 runtime or non-stable Microsoft Edge installation.
+737R7[7b7
+76768E8n8
+77R5a"
+7;8c8h8
+7?8O8g8
+7I8U8i8u8
+7Z7m7v7{7
+7Z8o8v:
+7d8k8r8
+7http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0E
+7i8|8;9
+8	9'9s9
+8 8$8<8@8X8\8t8
+8 8&8+82878<8N8\8h8n8s8z8
+8!8)8d8t8
+8#9=9N9
+8$8,848<8D8L8X8|8
+8(8H8x8
+8)999_9
+8*8O8T8_8d8z8
+8+909[9`9
+8+9I9R9X9
+80979A9Q9f9m9s9
+80<0@0D0H0L0P0T0X0\0`0d0h0l0p0t0x0|0
+82888T8g8
+8<8D8L8T8\8d8l8t8|8
+8<9`9e9
+8=8Q8k8
+8D9H9L9P9T9X9\9y9
+8DigiCert Trusted G4 TimeStamping RSA4096 SHA256 2025 CA1
+8DigiCert Trusted G4 TimeStamping RSA4096 SHA256 2025 CA10
+8Fe2-',w
+8G9X9_9j<
+8Q8!9?9p9~9
+8S9i9M<
+8SAMPtm
+8SAMPu/
+8`au-R
+8h8-9s9
+8y6i$Y
+9 9$9(9,94989<9@9H9P9X9\9`9d9h9l9p9t9x9|9
+9 9$9(9,9@9D9H9L9P9T9
+9!9<9I9P9^9
+9"9>9L9]9b9~9
+9#:7:A:
+9$9,949<9D9L9T9\9d9l9t9|9
+9':,:T:Y:	;
+9)909h9v9
+9)949>9D9i9
+9)999E9T9
+9):9:]:f;
+9*:/:4:9:B:_;h;
+9+:9:`:
+9+:l:{:
+9,989X9d9
+9.:3:R:e:v:
+9.:5:S:[:
+90989O9`9j9y9
+90A0I0Q0Y0w0
+949;9f9
+959H9c9o9t9
+97:?:E:
+99;I;o;|;
+99<N<y>
+9<9H9h9p9|9
+9?:D:O:Z:b:l:
+9C`u99C\t4
+9Y>)F$
+9^:d:);<;q;'<a=n>x>
+9j*Xf;
+:	;O;b;|;
+: :*:D:
+: :,:L:T:\:d:p:
+: ;$;(;,;0;4;8;<;@;D;P;T;X;\;`;d;x;
+:#:j:y:0;7;I;V;d;};
+:$:,:4:<:D:L:X:x:
+:%;.;7;B;J;U;^;g;m;
+:&=G>|>
+:(:0:8:D:d:p:
+:,:0:4:8:<:@:D:H:L:P:T:X:\:`:t:x:
+:-:B:V:b:m:r:|:
+:/;X;(<,<0<4<8<<<@<D<
+:0;F;|;
+:5z?yx
+:7;D;K;T;
+:=;C;_;
+:E:\:|:
+:EPyNh
+:G:L:\:
+:U|r*C
+:tjc@Ce<7
+; ;D;L;T;\;d;l;t;|;
+; <$<(<,<0<4<8<
+;";&;*;.;2;
+;";-;<;V;~;
+;$;,;4;<;D;L;T;\;d;l;t;|;
+;$;<;@;X;\;t;x;
+;$;D;L;T;X;\;`;h;p;x;|;
+;%;.;J;T;Z;c;
+;&;/;5;?;N;Y;o;~;
+;.;A;m;
+;1lh;&
+;1t+;u
+;4;T;{;
+;8;G;U;y;
+;:;F;P;Z;g;
+;D$ r/w
+;J;%<i=y=
+;J;O;.<8<K<\<f<
+;dy&k?M
+;k<p<x<
+;mGiAW:lt9
+< <(<,<4<@<`<l<
+< <(<0<8<@<H<P<X<`<h<p<x<
+< <(<@<P<T<X<\<`<d<h<l<p<t<x<
+< r#<*t
+<!=/=:=A=W=t=
+<"<)<0<7<_<n<u<
+<"t<<\t8< r4
+<$<,<4<<<D<L<T<\<d<l<t<|<
+<%<O<h<
+<(<.<F<V<
+<(<0<8<@<L<l<t<|<
+<,<1<6<F<W<\<a<q<
+<.=E=o=
+</<G<[<
+</assembly>
+<0<><Q<W<\<a<
+<1<8<?<
+<1=H=M=
+<1=O=Z=~=
+<3<Z<w<
+<4<C<L<V<e<p<
+<;=I=Z=
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<ItC<Lt3<Tt#<h
+<P=$>7>U>c>
+<R=d=v=
+<`=d=h=l=p=t=x=|=
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+<oU;A"
+<program name unknown>
+=	>!>W>^>q>
+= =$=(=@=D=\=`=x=|=
+= =%=.=3=8=?=L=Y=_=e=k=x=
+= =(=0=8=@=H=P=X=`=h=p=x=
+="=-=8=C=r=|=
+=$=D=L=T=\=d=p=
+=$>q>w>
+='=p=~=
+='>5>F>K>\>
+='?g?}?
+=(=L=X=`=
+=)=?=T=e=v=
+=)=`=y=
+=*=7=i>y>
+=,>=>P>k>
+=.=3=8=H=Y=^=c=s=
+=0>Z>n>
+=2=A=F=X=j=y=
+=5=8>Q>
+=5>T>h>m>
+=8=I=S=
+=<=D=P=p=
+=F=R=j=t=
+=F>X>q>
+=M>g>t>
+=\=`=d=h=l=p=t=x=|=
+=c=(>r>
+=j*Xf;
+=y2###
+>	?>?{?
+>	?F?U?
+> >(>0>8>@>H>P>X>`>h>p>x>
+> >(>0>8>@>H>P>\>|>
+> >8><>@>D>H>L>P>T>X>\>`>d>h>l>p>t>x>|>
+>!>)>Q>
+>$>,>4><>D>L>T>\>d>l>t>|>
+>$>,>T>X>t>x>
+>$>0><>H>T>`>l>x>
+>+>0>^>
+>,><>@>X>h>l>
+>/>A>S>
+>/>H>X>e>u>{>
+>0?;?G?Q?[?_?e?i?
+>3>?>F>T>y>
+>5>S>m>
+>7?F?R?\?i?t?
+>:>L>R>
+>?>I>S>b>l>
+>B>H>V>[>`>n>u>
+>J?e?j?x?
+>O>b>m>
+>\>b>i>u>{>
+>i>|>&?
+? ?(?0?8?@?H?P?X?`?h?p?x?
+? ?,?8?D?P?\?h?t?
+?!?1?C?H?R?c?h?r?
+?!?2?<?o?y?
+?"?E?Z?p?}?
+?#?Q?^?
+?$?(?8?H?L?d?t?x?
+?$?,?4?<?D?L?T?\?d?l?t?|?
+?$?C?a?
+?(?4?T?`?
+?+?9?>?C?`?z?
+?,?0?P?p?x?
+?,?6?C?y?
+?2?A?J?W?x?
+?333333
+?5?I?i?s?
+?5Wg4p
+?:+Y*0
+?=?I?W?
+?E?\?{?
+?T?Y?r?w?
+?W?c?n?
+?[v/-7)
+@!z\0%=
+@.data
+@.reloc
+@127.0.0.1
+@K_4]]
+@[Trm+
+@b;zO]
+@k[]hQR
+@t3iia
+A<lt'<tt
+AAa>z]
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+ACTIVITY_JOIN
+ACTIVITY_JOIN_REQUEST
+ACTIVITY_SPECTATE
+ADTDb&&oX
+ADVAPI32.dll
+ARPRQh
+AU.2Iv
+AcquireSRWLockExclusive
+AddPackageDependency
+Akk^Lb
+AppPolicyGetProcessTerminationMethod
+AppPolicyGetShowDeveloperDiagnostic
+AppPolicyGetThreadInitializationType
+AppPolicyGetWindowingModel
+Applied
+AreFileApisANSI
+Assertion failed!
+Assertion failed: %Ts, file %Ts, line %d
+August
+A{kqNP
+B V7,-
+B0\0o0
+B>075#
+BASE BOARD SERIAL NUMBER
+BCryptCloseAlgorithmProvider
+BCryptCreateHash
+BCryptDestroyHash
+BCryptFinishHash
+BCryptGetProperty
+BCryptHashData
+BCryptOpenAlgorithmProvider
+BFC67'
+B_O'S$
+Bad ipc frame
+BrowserExecutableFolder
+C PjPW
+C$PjQW
+C*PjTW
+C+PjUW
+C,PjVW
+C-PjWW
+C.PjRW
+C/PjSW
+C:\Users\Joseph\Desktop\Mikeys\Something-For-Later-master\Something-For-Later-master\sdk\discordrpc\connection_win.cpp
+C:\Users\Joseph\Desktop\Mikeys\Something-For-Later-master\Something-For-Later-master\sdk\discordrpc\rapidjson\allocators.h
+C:\Users\Joseph\Desktop\Mikeys\Something-For-Later-master\Something-For-Later-master\sdk\discordrpc\rapidjson\document.h
+C:\Users\Joseph\Desktop\Mikeys\Something-For-Later-master\Something-For-Later-master\sdk\discordrpc\rapidjson\encodings.h
+C:\Users\Joseph\Desktop\Mikeys\Something-For-Later-master\Something-For-Later-master\sdk\discordrpc\rapidjson\internal\pow10.h
+C:\Users\Joseph\Desktop\Mikeys\Something-For-Later-master\Something-For-Later-master\sdk\discordrpc\rapidjson\internal\stack.h
+C:\Users\Joseph\Desktop\Mikeys\Something-For-Later-master\Something-For-Later-master\sdk\discordrpc\rapidjson\reader.h
+C:\Users\Joseph\Desktop\Mikeys\Something-For-Later-master\Something-For-Later-master\sdk\discordrpc\rapidjson\stream.h
+C:\Users\Joseph\Desktop\Mikeys\Something-For-Later-master\Something-For-Later-master\sdk\discordrpc\rapidjson\writer.h
+C:\Users\Joseph\Desktop\Mikeys\Something-For-Later-master\Something-For-Later-master\sdk\discordrpc\serialization.h
+CHASSIS SERIAL NUMBER
+CHPjPW
+CLPjQW
+CONOUT$
+CRYPT32.dll
+Cd'2DJ
+ChannelSearchKind
+ClientDllFound
+ClientState key not found
+CloseHandle
+CoInitializeEx
+CoTaskMemFree
+CoUninitialize
+Codegic CA G2
+Codegic CA G20
+Codegic Root CA G20
+Codegic1
+CompanyName
+CompareStringEx
+Content-Type: application/json
+Copyright (C) 2026 New Life Roleplay
+CorExitProcess
+Could not start the download.
+Couldn't reach the login server. Try again.
+CreateDXGIFactory1
+CreateDirectoryW
+CreateFileW
+CreateProcessA
+CreateProcessW
+CreateRoundRectRgn
+CreateThread
+CreateToolhelp32Snapshot
+CreateWebViewEnvironmentError
+CreateWebViewEnvironmentWithOptionsInternal
+CreateWindowExW
+CryptProtectData
+CryptUnprotectData
+D$ OJG
+D$,+D$$f
+D$0+D$(
+D$PSVW
+D$\SAMP
+D$`PRLN
+D8(HXtIf
+D8(Ht5F
+DEFAULT STRING
+DISPATCH
+DSoftware\Policies\Microsoft\Edge\WebView2\
+December
+DecodePointer
+DefWindowProcW
+DeleteCriticalSection
+DeleteFileW
+Detail
+DeviceIoControl
+DgWnq3q
+DigiCert Assured ID Root CA0
+DigiCert Inc1
+DigiCert Trusted Root G40
+DigiCert, Inc.1;09
+DigiCert, Inc.1A0?
+DispatchMessageW
+DllCanUnloadNow
+DowngradeVersionPolicy
+Downloading game files
+E ^PQQQQ
+EBWebView value not found
+EBWebView\x86\EmbeddedBrowserWebView.dll
+ELC_ALL
+EncodePointer
+EnterCriticalSection
+EnumDisplaySettingsW
+EnumSystemLocalesEx
+EnumSystemLocalesW
+EnumWindows
+EventRegister
+EventSetInformation
+EventUnregister
+EventWriteTransfer
+ExitProcess
+ExitThread
+Expression: 
+F +F4+
+FFFFFFFF
+February
+File: 
+FileDescription
+FileVersion
+FindClose
+FindFirstFileExW
+FindFirstFileW
+FindNextFileW
+FindWindowW
+Finishing up
+Fja-JP
+FlashWindow
+FlsAlloc
+FlsFree
+FlsGetValue
+FlsGetValue2
+FlsSetValue
+FlushFileBuffers
+FlushInstructionCache
+For information on how your program can cause an assertion
+Fp*we?. 
+FreeAddrInfoW
+FreeEnvironmentStringsW
+FreeLibrary
+FreeLibraryAndExitThread
+Friday
+G$+G ;
+G0_^[]
+G@1J:4
+GDI32.dll
+GEBWebView
+GcHf:b
+GetACP
+GetActiveWindow
+GetAdaptersAddresses
+GetAddrInfoW
+GetCPInfo
+GetClientRect
+GetCommandLineA
+GetCommandLineW
+GetConsoleMode
+GetConsoleOutputCP
+GetCurrentApplicationUserModelId
+GetCurrentPackageInfo
+GetCurrentProcess
+GetCurrentProcessExplicitAppUserModelID
+GetCurrentProcessId
+GetCurrentThreadId
+GetDateFormatEx
+GetDpiForWindow
+GetEnvironmentStringsW
+GetEnvironmentVariableW
+GetExitCodeProcess
+GetExitCodeThread
+GetFileAttributesW
+GetFileSizeEx
+GetFileType
+GetLastActivePopup
+GetLastError
+GetLocaleInfoEx
+GetLocaleInfoW
+GetLogicalProcessorInformationEx
+GetMessageW
+GetModuleFileNameW
+GetModuleHandleA
+GetModuleHandleExW
+GetModuleHandleW
+GetMonitorInfoW
+GetOEMCP
+GetPrivateProfileIntW
+GetProcAddress
+GetProcessHeap
+GetProcessWindowStation
+GetSidSubAuthority
+GetSidSubAuthorityCount
+GetSize() >= count * sizeof(T)
+GetSize() >= sizeof(T)
+GetStartupInfoW
+GetStdHandle
+GetStockObject
+GetStringTypeW
+GetSystemFirmwareTable
+GetSystemMetrics
+GetSystemPowerStatus
+GetSystemTimeAsFileTime
+GetSystemTimePreciseAsFileTime
+GetThreadContext
+GetTickCount
+GetTimeFormatEx
+GetTokenInformation
+GetUserDefaultLCID
+GetUserDefaultLocaleName
+GetUserObjectInformationW
+GetVolumeInformationW
+GetWindow
+GetWindowRect
+GetWindowThreadProcessId
+GetWindowsDirectoryW
+GlobalMemoryStatusEx
+H2)Sn;
+HD Liveries
+HD Wheels
+HH:mm:ss
+HRESULT
+HeapAlloc
+HeapFree
+HeapReAlloc
+HeapSize
+HrPq;F
+IDAT<tn
+IDATX{
+INVALID
+IPHLPAPI.DLL
+In the Main Menu
+InitializeCriticalSectionEx
+InitializeSListHead
+InstalledRuntime
+InternalName
+Invalid EBWebView path format
+Invalid version format
+IsDebuggerPresent
+IsObject()
+IsProcessorFeaturePresent
+IsString()
+IsValidCodePage
+IsValidLocale
+IsValidLocaleName
+IsWindowVisible
+Izi3D8G
+January
+JjlZf;
+Join Discord!
+K AIIRi
+KERNEL32.dll
+KL:rYX"L
+KPzA5R]	|s
+KW^%?s
+Kernel32.dll
+KillTimer
+Kz{y/i
+L$0+L$8
+L$T_^3
+L$\_^[3
+LCIDToLocaleName
+LCMapStringEx
+LCMapStringW
+LC_COLLATE
+LC_CTYPE
+LC_MONETARY
+LC_NUMERIC
+LC_TIME
+LOCALAPPDATA
+LeaveCriticalSection
+LegalCopyright
+Line: 
+Ll~3;7
+LoadCursorW
+LoadImageW
+LoadLibraryA
+LoadLibraryExW
+LoadLibraryW
+LocalAlloc
+LocalFree
+LocaleNameToLCID
+Login cancelled.
+Login failed. Try again.
+Login timed out. Try again.
+M$j"^Q
+M,j"^QRRRRR
+MM/dd/yy
+MMS[]e
+MachineGuid
+Message
+MessageBoxA
+MessageBoxW
+Microsoft Visual C++ Runtime Library
+Microsoft.MSEdgeWebView.Loader
+Microsoft.WebView2Runtime.Beta_8wekyb3d8bbwe
+Microsoft.WebView2Runtime.Canary_8wekyb3d8bbwe
+Microsoft.WebView2Runtime.Dev_8wekyb3d8bbwe
+Microsoft.WebView2Runtime.Internal_8wekyb3d8bbwe
+Monday
+MonitorFromWindow
+MoveFileExW
+MultiByteToWideChar
+N.jxXf;
+NAN(IND)
+NAN(SNAN)
+NLRP content mark
+NLRP launcher session
+NLRPLauncher/0.11
+NLRP_DISCORD_TOKEN
+NLRP_EXIT_HWND
+NLRP_PERF
+NOT APPLICABLE
+NOT SPECIFIED
+NX9F`t1
+New Life Roleplay
+New Life Roleplay Launcher
+New Life Roleplay needs the Microsoft Edge WebView2 runtime, which is missing from this PC.
+New Life Roleplay1
+NewLifeRoleplay.Client
+Nhttp://crl3.digicert.com/DigiCertTrustedG4TimeStampingRSA4096SHA2562025CA1.crl0 
+No version mapping found
+November
+ObjectLength
+October
+Open the Microsoft download page to install it?
+OpenProcess
+OpenProcessToken
+OriginalFilename
+OutputDebugStringA
+OutputDebugStringW
+P&Z	ea
+P6DNMC
+PP9E u
+PPPPPPPP
+PPPPPWV
+PRRRRR
+PVVVVV
+PWWWWW
+PacksDisabled
+PacksSeeded
+PartA_PrivTags
+Partial data in frame
+PathFileExistsW
+PathRemoveFileSpecW
+PeekNamedPipe
+PerfSettings
+Pipe closed
+Player
+PlayerName
+Please reinstall New Life Roleplay.
+Policy applied
+PostMessageW
+PostQuitMessage
+Process32FirstW
+Process32NextW
+ProductName
+ProductVersion
+Program: 
+PwMa3m
+QQQQh,
+QQSVj8j@
+Qg@IW/
+Qhttp://cacerts.digicert.com/DigiCertTrustedG4TimeStampingRSA4096SHA2562025CA1.crt0_
+QueryFullProcessImageNameW
+QueryPerformanceCounter
+QueryPerformanceFrequency
+R,ys1F
+RSDSZD|
+RaiseException
+ReadConsoleW
+ReadFile
+RegCloseKey
+RegCreateKeyExW
+RegGetValueW
+RegOpenKeyExW
+RegQueryValueExW
+RegSetValueExW
+RegisterClassExW
+ReleaseCapture
+ReleaseChannelPreference
+ReleaseChannels
+ReleaseSRWLockExclusive
+RemoveDirectoryW
+ResumeThread
+Rj|"4R
+RoInitialize
+RoUninitialize
+RtlUnwind
+SERIAL
+SERIALNUMBER
+SET_ACTIVITY
+SHA256
+SHELL32.dll
+SHGetKnownFolderPath
+SHLWAPI.dll
+SJpY=K
+SSSPSW
+STANDARD
+SUBSCRIBE
+SWt@jU
+SY5Zaj
+SYSTEM SERIAL NUMBER
+SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}
+Saeo'	 
+Saturday
+SendMessageW
+September
+ServerChoice
+SetCurrentProcessExplicitAppUserModelID
+SetEndOfFile
+SetEnvironmentVariableA
+SetFileAttributesW
+SetFilePointer
+SetFilePointerEx
+SetForegroundWindow
+SetLastError
+SetProcessDpiAwarenessContext
+SetStdHandle
+SetThreadContext
+SetTimer
+SetUnhandledExceptionFilter
+SetWindowPos
+SetWindowRgn
+ShellExecuteW
+ShowWindow
+Si\QCo
+SleepConditionVariableSRW
+Software\Classes\nlrplauncher
+Software\Microsoft\EdgeUpdate\ClientState\
+Software\Microsoft\EdgeUpdate\Clients\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062}
+Software\Policies\Microsoft\Edge\WebView2\DowngradeVersion
+Software\SAMP
+StringFileInfo
+Sunday
+SuspendThread
+Swvtb+
+T:6D]/
+TD%}Gf
+TO BE FILLED BY O.E.M.
+Target folder not found
+TerminateProcess
+This launcher is currently staff-only.
+Thursday
+TranslateMessage
+Translation
+TryAcquireSRWLockExclusive
+TryCreatePackageDependency
+Tt)jhZf;
+Tuesday
+T{04t$_
+UNKNOWN 0x%08X
+UNSUBSCRIBE
+UOf3vf
+UQPXY]Y[
+URL Protocol
+URL:NLRP Launcher
+URPQQhP
+USER32.dll
+UTF-16LEUNICODE
+UUUUtn
+UnhandledExceptionFilter
+Unknown exception
+UpdateWindow
+UseLocalServer
+UserDataFolder
+V +V4+
+V$yriqS
+V,!_d+
+V.jx_f;
+VPPPPP
+VSRSQV
+VSSSSS
+VS_VERSION_INFO
+VarFileInfo
+Vegetation
+Version value is empty
+VgpAfY
+VirtualProtect
+VirtualProtectEx
+Vj0XPW
+WBJX#hk
+WEBVIEW2_BROWSER_EXECUTABLE_FOLDER
+WEBVIEW2_CHANNEL_SEARCH_KIND
+WEBVIEW2_RELEASE_CHANNELS
+WEBVIEW2_RELEASE_CHANNEL_PREFERENCE
+WEBVIEW2_USER_DATA_FOLDER
+WEBVIEW2_USE_EDGE_VIEW
+WINHTTP.dll
+WS2_32.dll
+WSAIoctl
+WVVVVV
+W\)g]t
+WaitForSingleObject
+WaitForSingleObjectEx
+WaitNamedPipeW
+WakeAllConditionVariable
+Weapons
+WebView2: CoreWebView2Environment failed when trying to call into EmbeddedBrowserWebView.dll. hr=0x
+WebView2: DowngradeVersion ClientState key not found
+WebView2: DowngradeVersion EBWebView value not found
+WebView2: DowngradeVersion invalid EBWebView path format
+WebView2: DowngradeVersion invalid version format
+WebView2: DowngradeVersion no version mapping found
+WebView2: DowngradeVersion policy applied, redirecting to 
+WebView2: DowngradeVersion policy resolved
+WebView2: DowngradeVersion target folder not found
+WebView2: DowngradeVersion version value is empty
+WebView2: Failed to find the WebView2 client dll at: 
+WebView2: Failed to find the app exe path.
+WebView2: This error (0x8007007E) typically indicates missing binaries or an architecture mismatch. Please ensure the correct binaries (WebView2Loader.dll, EmbeddedBrowserWebView.dll, etc.) for the target architecture (x86/x64/ARM64) are deployed
+WebView2: skipped an incompatible version 
+WebView2: skipped inaccessible 
+Wednesday
+WgHf;W
+WideCharToMultiByte
+WinHttpCloseHandle
+WinHttpConnect
+WinHttpOpen
+WinHttpOpenRequest
+WinHttpQueryDataAvailable
+WinHttpQueryHeaders
+WinHttpReadData
+WinHttpReceiveResponse
+WinHttpSendRequest
+WinHttpSetTimeouts
+Windows could not report the location of the Program Files folder, so the launcher cannot find the game directory.
+WmBZxk
+WriteConsoleW
+WriteFile
+WritePrivateProfileStringW
+WriteProcessMemory
+XGB.o	k8
+Y9CXu>Wj@h
+YYhd4F
+You are banned from New Life Roleplay.
+ZIDATx
+[PVVVVV
+[Profiles.Default.IgnoreMods]
+[]()$@._=
+[aOni*{
+\..\..\ui\dist
+\..\launcher\web\assets\
+\III.VC.SA.WindowedMode.ini
+\NLRPLauncher
+\New Life Roleplay\game
+\QaTvl
+\\.\PhysicalDrive0
+\\?\pipe\discord-ipc-0
+\index.html
+\modloader\modloader.ini
+\nlrp_crash.json
+\session.bin
+\u%04x
+\u2026"}
+\webview2_data
+].Jt%t
+]7W;f)
+]C9I1i
+]J<0"0i3
+^PQQQQQ
+^x~-V,_
+_PSSSSS
+__based(
+__cdecl
+__clrcall
+__eabi
+__fastcall
+__preserve_none
+__ptr64
+__restrict
+__stdcall
+__swift_1
+__swift_2
+__swift_3
+__thiscall
+__unaligned
+__vectorcall
+_hypot
+_ignore
+_nextafter
+_t^PVj@
+`" TPg 
+`.rdata
+`anonymous namespace'
+`copy constructor closure'
+`default constructor closure'
+`dynamic atexit destructor for '
+`dynamic initializer for '
+`eh vector constructor iterator'
+`eh vector copy constructor iterator'
+`eh vector destructor iterator'
+`eh vector vbase constructor iterator'
+`eh vector vbase copy constructor iterator'
+`local static guard'
+`local static thread guard'
+`local vftable constructor closure'
+`local vftable'
+`managed vector constructor iterator'
+`managed vector copy constructor iterator'
+`managed vector destructor iterator'
+`omni callsig'
+`placement delete closure'
+`placement delete[] closure'
+`riGe5@
+`scalar deleting destructor'
+`string'
+`typeof'
+`udt returning'
+`vbase destructor'
+`vbtable'
+`vcall'
+`vector constructor iterator'
+`vector copy constructor iterator'
+`vector deleting destructor'
+`vector destructor iterator'
+`vector vbase constructor iterator'
+`vector vbase copy constructor iterator'
+`vftable'
+`virtual displacement map'
+a#_#,|
+abcdefghijklmnopqrstuvwxyz
+activity
+address family not supported
+address in use
+address not available
+advapi32
+allocator_
+already connected
+america
+american
+american english
+american-english
+api-ms-
+api-ms-win-appmodel-runtime-l1-1-2
+api-ms-win-core-datetime-l1-1-1
+api-ms-win-core-fibers-l1-1-2
+api-ms-win-core-file-l1-2-2
+api-ms-win-core-file-l1-2-4
+api-ms-win-core-file-l2-1-4
+api-ms-win-core-localization-l1-2-1
+api-ms-win-core-localization-obsolete-l1-2-0
+api-ms-win-core-processthreads-l1-1-2
+api-ms-win-core-string-l1-1-0
+api-ms-win-core-synch-l1-2-0
+api-ms-win-core-sysinfo-l1-2-1
+api-ms-win-core-winrt-l1-1-0
+api-ms-win-core-xstate-l2-1-0
+api-ms-win-rtcore-ntuser-window-l1-1-0
+api-ms-win-security-systemfunctions-l1-1-0
+api.newliferp.online
+argument list too long
+argument out of domain
+assets
+australian
+auth/login
+auth/logout
+auth/resumeRetry
+avatar
+az-AZ-Cyrl
+az-AZ-Latn
+az-az-cyrl
+az-az-latn
+bWDaEDPK
+bad address
+bad allocation
+bad array new length
+bad cast
+bad exception
+bad file descriptor
+bad locale name
+bad message
+banned
+bcrypt.dll
+belgian
+britain
+broken pipe
+bs-BA-Latn
+bs-ba-latn
+buffer != 0
+buttons
+bytesToRead == bytesRead
+canadian
+canary
+cancelled
+cannot write
+cdn.newliferp.online
+chinese
+chinese-hongkong
+chinese-simplified
+chinese-singapore
+chinese-traditional
+client_id
+codepoint <= 0x10FFFF
+connection aborted
+connection already in progress
+connection refused
+connection reset
+crash/report
+cross device link
+d	vp>s
+d%r 6[
+d*;w/gn~I
+dEBWebView
+dddd, MMMM dd, yyyy
+destination address required
+details
+device or resource busy
+directory not empty
+discordToken
+discriminator
+disk full?
+div-MV
+div-mv
+dst_ != 0
+duration
+dutch-belgian
+dxgi.dll
+e-j4E+Z
+eX2L8L
+ej/8q	)
+england
+english-american
+english-aus
+english-belize
+english-can
+english-caribbean
+english-ire
+english-jamaica
+english-nz
+english-south africa
+english-trinidad y tobago
+english-uk
+english-us
+english-usa
+executable format error
+expired
+ext-ms-
+ext-ms-win-ntuser-dialogbox-l1-1-0
+ext-ms-win-ntuser-windowstation-l1-1-0
+f9:t!V
+f9<H_}
+failure, see the Visual C++ documentation on asserts
+file exists
+file too large
+filename too long
+french-belgian
+french-canadian
+french-luxembourg
+french-swiss
+function not supported
+gNLRPLauncherShell
+game/play
+game_icon
+generic
+german-austrian
+german-lichtenstein
+german-luxembourg
+german-swiss
+great britain
+hash init
+hash mismatch
+hkE_O/?'M
+hoJAFA
+holland
+hong-kong
+host unreachable
+http://ocsp.digicert.com0A
+http://ocsp.digicert.com0C
+http://ocsp.digicert.com0]
+https://
+https://discord.gg/NvCGBbVPwe
+https://go.microsoft.com/fwlink/p/?LinkId=2124703
+i0|0L1
+i8v{)D~
+i;yv#O
+identifier removed
+illegal byte sequence
+inappropriate io control operation
+instance
+internal
+interrupted
+invalid argument
+invalid seek
+invalid string position
+io error
+ios_base::badbit set
+ios_base::eofbit set
+ios_base::failbit set
+iostream
+iostream stream error
+irish-english
+is a directory
+is.Peek() == '['
+is.Peek() == 'f'
+is.Peek() == 'n'
+is.Peek() == 't'
+is.Peek() == '{'
+italian-swiss
+j	PjYV
+j	hh+G
+j"[WVVVV
+j"^f92
+j"_VSSSS
+j"_f9z
+j$QVPWj
+j0Z9^4t
+jjjjjj
+kernel32
+kernelbase
+kernelbase.dll
+kok-IN
+kok-in
+kxXgMt
+large_image
+large_text
+level_stack_.GetSize() >= sizeof(Level)
+level_stack_.template Top<Level>()->inArray
+localhost
+location
+lpJ-N<c
+lq76;U
+mG5Vtm
+mMlsOY
+map/set too long
+message
+message size
+mfZJGwu
+mscoree.dll
+mv^B^Z
+n >= 0 && n <= 308
+n%OQt 1
+nSX1WsD
+nan(ind)
+nan(snan)
+network
+network down
+network reset
+network unreachable
+new-zealand
+nlrp-launcher-session-v1
+nlrp.launcher
+nlrp_launcher
+nlrp_launcher.exe
+nlrp_launcher.pdb
+nlrplauncher://
+no buffer space
+no child process
+no link
+no lock available
+no message
+no message available
+no protocol option
+no space on device
+no stream resources
+no such device
+no such device or address
+no such file or directory
+no such process
+norwegian
+norwegian-bokmal
+norwegian-nynorsk
+not a directory
+not a socket
+not a stream
+not connected
+not enough memory
+not supported
+not_staff
+ole32.dll
+operation canceled
+operation in progress
+operation not permitted
+operation not supported
+operation would block
+operator
+operator "" 
+operator co_await
+operator<=>
+out_of_range was thrown in -fno-exceptions mode with message "%s"
+outdated
+owner dead
+p&T-'M0
+p:x:|:
+pD8x'Q
+packsDisabled
+permission denied
+portuguese-brazilian
+pr china
+pr-china
+privacy
+protocol error
+protocol not supported
+ps2_vehicles_sa
+puerto-rico
+qIDATx
+qT #J{
+q]@2%%]
+quality
+quality/probeResult
+quz-BO
+quz-EC
+quz-PE
+quz-bo
+quz-ec
+quz-pe
+rbuS01
+read only file system
+reason
+remembered
+reopen
+replace failed
+request
+reread
+resource deadlock would occur
+resource unavailable try again
+restrict(
+result out of range
+rhs.IsString()
+rwUCuM
+s != 0
+s.Peek() == '\"'
+s9:[ws 
+sC.sTt
+s\ax}?
+secret
+secrets
+server
+server/requestStatus
+session
+settings/setPacks
+settings/setPerf
+settings/setQuality
+settings/setServer
+settings/setUsername
+settings/setVsync
+shell/openExternal
+shell32.dll
+shell\open\command
+short segment
+sj*Xf;
+slovak
+sma-NO
+sma-SE
+sma-no
+sma-se
+small_image
+small_text
+smj-NO
+smj-SE
+smj-no
+smj-se
+smn-FI
+smn-fi
+sms-FI
+sms-fi
+south africa
+south korea
+south-africa
+south-korea
+spanish-argentina
+spanish-bolivia
+spanish-chile
+spanish-colombia
+spanish-costa rica
+spanish-dominican republic
+spanish-ecuador
+spanish-el salvador
+spanish-guatemala
+spanish-honduras
+spanish-mexican
+spanish-modern
+spanish-nicaragua
+spanish-panama
+spanish-paraguay
+spanish-peru
+spanish-puerto rico
+spanish-uruguay
+spanish-venezuela
+spectate
+sr-BA-Cyrl
+sr-BA-Latn
+sr-SP-Cyrl
+sr-SP-Latn
+sr-ba-cyrl
+sr-ba-latn
+sr-sp-cyrl
+sr-sp-latn
+stackTop_ + sizeof(T) * count <= stackEnd_
+stack_.GetSize() == sizeof(ValueType)
+state not recoverable
+stream timeout
+string too long
+string_view::substr
+success
+swedish-finland
+syr-SY
+syr-sy
+t	=csm
+t"j	[f;
+t/hX{F
+tC7Ddx
+tRange: bytes=%llu-%llu
+tSOFTWARE\Microsoft\EdgeUpdate\ClientState\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}
+tXYVy>97u
+t^j*Yf
+t_u;r{
+text file busy
+this != &rhs
+timed out
+timestamps
+too many files open
+too many files open in system
+too many links
+too many symbolic link levels
+trinidad & tobago
+type == kStringType
+u)9F(t
+u/j,Xf;
+u29K\t-
+uL-f&g
+uSOFTWARE\Microsoft\Cryptography
+ui/ready
+united-kingdom
+united-states
+unknown error
+update/retry
+user override
+user32
+username
+uz-UZ-Cyrl
+uz-UZ-Latn
+uz-uz-cyrl
+uz-uz-latn
+v	N+D$
+v(*mr{q
+v,_3K!/
+v2!L.2
+v=Y]Bv
+vFYFJ7:
+value too large
+vector too long
+vj*Xf;
+wCHDpD_g
+wWebView2: CoreWebView2Environment failed when trying to LoadLibrary: hr=0x
+window/close
+window/dragStart
+window/minimize
+wrong protocol type
+wsprintfA
+www.digicert.com1!0
+www.digicert.com1$0"
+x!JZB(
+x0<1r1y1
+xg^Jp5|
+yre^x1
+z%aU46
+z.ld_R
+zd?YsB8
+zh-CHS
+zh-CHT
+zh-chs
+zh-cht
+zyNKEz
+{"code":"
+{"k":"
+{"kind":0}
+{"session":"
+{"type":"auth/banned","message":"
+{"type":"auth/result","ok":false,"error":"
+{"type":"auth/result","ok":false}
+{"type":"auth/result","ok":true,"account":{"username":"
+{"type":"auth/resumeFailed"}
+{"type":"auth/resuming"}
+{"type":"crash/reportResult","ok":false}
+{"type":"crash/reportResult","ok":true}
+{"type":"game/crashed",
+{"type":"game/crashed","code":"
+{"type":"game/exit","exit":
+{"type":"game/exit","exit":{"kind":2,"reason":"
+{"type":"game/exit","exit":{"kind":8,"reason":"
+{"type":"game/exit","exit":{"kind":9,"reason":"
+{"type":"game/failed","message":"Couldn't start the game. Try reinstalling from the launcher."}
+{"type":"game/launching"}
+{"type":"game/running"}
+{"type":"quality/tier","tier":"
+{"type":"server/status","status":{"ok":%s,"online":%d,"maxPlayers":%d,"ping":%d,"uptime":"%d%%"}}
+{"type":"settings/info","playerName":"
+{"type":"update/done"}
+{"type":"update/failed","message":"
+{"type":"update/progress","pct":%d,"label":"%ls","speed":%llu}
+{"type":"update/progress","pct":%d,"label":"Verifying game files\u2026"}
+{"type":"update/progress","pct":0,"label":"Checking for updates\u2026"}
+{"type":"update/progress","pct":0,"label":"Updating launcher
+{"type":"update/progress","pct":100,"label":"Restarting\u2026"}
+{"v":1,"c":[
+{0D50BFEC-CD6A-4F9A-964C-C7416E3ACB10}
+{2CD8A007-E189-409D-A2C8-9AF4EF3C72AA}
+{65C35B14-6C1D-4122-AC46-7148CC9D6497}
+{BE59E8FD-089A-411B-A3B0-051D9E417818}
+{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}
+{zel#|67
+|9[.he
+|j3&s*
+}+1.4N)
+}XaJ41m
+}cTCL&a
+}f';vHc 
+~ $s%r
+~!QPj XP
+~&3P@WTxO
+~[zmXv
+~`PQ/L-
+~qj#k"
