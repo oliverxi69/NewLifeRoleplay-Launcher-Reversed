@@ -1,0 +1,64 @@
+address	name_in_binary	reconstructed_as	module	confidence
+0x0040f740	FUN_0040f740	nlrp::net::HttpRequestRaw	networking	HIGH
+0x0042e030	FUN_0042e030	nlrp::net::DownloadWithRetry	networking	MEDIUM
+0x00404b20	FUN_00404b20	nlrp::fs::GetGtaPath	filesystem	HIGH
+0x00404c90	FUN_00404c90	nlrp::fs::DetectLegacySampInstall	filesystem	MEDIUM
+0x004050f0	FUN_004050f0	nlrp::fs::LoadPerfSetting	filesystem	MEDIUM
+0x00405290	FUN_00405290	nlrp::fs::SavePerfSetting	filesystem	MEDIUM
+0x00405650	FUN_00405650	nlrp::fs::SaveVsyncSetting	filesystem	MEDIUM
+0x004054c0	FUN_004054c0	nlrp::fs::ApplyWindowedModeIni	filesystem	HIGH
+0x00406540	FUN_00406540	nlrp::fs::ApplyModloaderIni	filesystem	HIGH
+0x00407940	FUN_00407940	nlrp::fs::Fs_Unknown_00407940	filesystem	LOW
+0x00407780	FUN_00407780	nlrp::fs::ReadVsyncFieldFromMessage	filesystem	MEDIUM
+0x00408010	FUN_00408010	nlrp::fs::BuildSettingsInfoJson / nlrp::ipc::PushSettingsInfo	filesystem/ipc_bridge	MEDIUM
+0x00415d60	FUN_00415d60	nlrp::fs::EnumerateGpuDescriptions	filesystem	HIGH
+0x00416620	FUN_00416620	nlrp::fs::Fs_Unknown_00416620	filesystem	LOW
+0x004172f0	FUN_004172f0	nlrp::fs::Fs_Unknown_004172f0	filesystem	LOW
+0x004181b0	FUN_004181b0	nlrp::fs::LoadSession/SaveSession (path helper)	filesystem	MEDIUM
+0x00418420	FUN_00418420	nlrp::fs::LoadSession/SaveSession	filesystem	MEDIUM
+0x004187d0	FUN_004187d0	nlrp::fs::LoadSession/SaveSession (key helper)	filesystem	MEDIUM
+0x0040f0f0	FUN_0040f0f0	nlrp::fs::JsonEscapeUnicode	filesystem	HIGH
+0x0041f950	FUN_0041f950	nlrp::auth::ComputeHardwareId	authentication	HIGH
+0x0041e950	FUN_0041e950	(ComputeHardwareId helper, component accumulation)	authentication	MEDIUM
+0x0041f700	FUN_0041f700	(ComputeHardwareId helper)	authentication	MEDIUM
+0x00420cc0	FUN_00420cc0	(ComputeHardwareId helper)	authentication	MEDIUM
+0x00420fd0	FUN_00420fd0	(ComputeHardwareId helper)	authentication	MEDIUM
+0x0041ee50	FUN_0041ee50	(hash-input accumulation helper)	authentication	MEDIUM
+0x0040ffe0	FUN_0040ffe0	nlrp::auth::StartDiscordLogin	authentication	HIGH
+0x004101e0	FUN_004101e0	nlrp::auth::RunLoginWorker	authentication	LOW
+0x00411060	FUN_00411060	nlrp::auth::ResumeSession	authentication	HIGH
+0x00411c90	FUN_00411c90	nlrp::auth::Logout	authentication	MEDIUM
+0x00411f80	FUN_00411f80	nlrp::auth::NotifyServerLogout	authentication	MEDIUM
+0x00412270	FUN_00412270	nlrp::auth::Auth_Unknown_00412270	authentication	LOW
+0x0040fa10	FUN_0040fa10	nlrp::auth::PostAuthError	authentication	HIGH
+0x0040fcd0	FUN_0040fcd0	nlrp::auth::PostAuthSuccess	authentication	HIGH
+0x0040cdf0	FUN_0040cdf0	nlrp::process::LaunchGameWorker	process_manager	MEDIUM
+0x0041bb10	FUN_0041bb10	nlrp::process::WriteCrashReport	process_manager	MEDIUM
+0x0041c850	FUN_0041c850	nlrp::process::PrepareGameEnvironment	process_manager	MEDIUM
+0x0041d720	FUN_0041d720	nlrp::process::MonitorGameProcess	process_manager	MEDIUM
+0x00424930	FUN_00424930	nlrp::process::Process_Unknown_00424930	process_manager	LOW
+0x00424c70	FUN_00424c70	nlrp::process::Process_Unknown_00424c70	process_manager	LOW
+0x00422260	FUN_00422260	nlrp::process::Process_ContentMark	process_manager	LOW
+0x0043aa30	FUN_0043aa30	nlrp::process::StartWorkerThread	process_manager	HIGH
+0x0043aa60	FUN_0043aa60	nlrp::process::JoinWorkerThread	process_manager	HIGH
+0x0043ab00	FUN_0043ab00	nlrp::process::TerminateLauncher	process_manager	HIGH
+0x0043aef0	FUN_0043aef0	(WaitForSingleObject+CloseHandle wrapper, used by JoinWorkerThread)	process_manager	HIGH
+0x00412d60	FUN_00412d60	nlrp::update::RequestLaunchGate	update_manager	MEDIUM
+0x00425700	FUN_00425700	nlrp::update::VerifyGameFiles	update_manager	MEDIUM
+0x004261a0	FUN_004261a0	nlrp::update::Update_Unknown_004261a0	update_manager	LOW
+0x0042a700	FUN_0042a700	nlrp::update::PushDownloadProgress	update_manager	MEDIUM
+0x0042ae70	FUN_0042ae70	nlrp::update::BuildPatchRequest	update_manager	MEDIUM
+0x0042bae0	FUN_0042bae0	nlrp::update::VerifyFileHash	update_manager	HIGH
+0x0042bed0	FUN_0042bed0	nlrp::update::Update_IterateManifestEntries	update_manager	LOW
+0x0042cdc0	FUN_0042cdc0	nlrp::update::Update_IterateManifestEntries (cont.)	update_manager	LOW
+0x0042d0b0	FUN_0042d0b0	nlrp::update::StagedPatchPath	update_manager	MEDIUM
+0x0042fac0	FUN_0042fac0	nlrp::update::WebAssetsUpdateDir	update_manager	MEDIUM
+0x00430720	FUN_00430720	nlrp::update::SelfUpdateAndRelaunch	update_manager	MEDIUM
+0x00409aa0	FUN_00409aa0	nlrp::ipc::DispatchMessage	ipc_bridge	MEDIUM
+0x00404550	FUN_00404550	nlrp::ipc::MessageIs	ipc_bridge	HIGH
+0x00404750	FUN_00404750	nlrp::ipc::ResolveWebUiPath	ipc_bridge	MEDIUM
+0x00408610	FUN_00408610	nlrp::ipc::PushQualityTier	ipc_bridge	MEDIUM
+0x00408830	FUN_00408830	nlrp::ipc::KickUpdateCheck	ipc_bridge	LOW
+0x0040b290	FUN_0040b290	nlrp::launcher::ParseProtocolActivation	launcher	HIGH
+0x00414190	FUN_00414190	nlrp::launcher::RegisterProtocolHandler	launcher	HIGH
+0x0040b4a0	FUN_0040b4a0	nlrp::launcher::RunMessageLoop	launcher	HIGH
